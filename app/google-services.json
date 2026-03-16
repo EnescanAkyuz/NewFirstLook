@@ -1,0 +1,108 @@
+{
+  "project_info": {
+    "project_number": "979720913980",
+    "project_id": "aifaceanalyzing",
+    "storage_bucket": "aifaceanalyzing.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:979720913980:android:59baf9bb0af9aba2792f39",
+        "android_client_info": {
+          "package_name": "com.crosshyper.AIFace"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "979720913980-3kvllonoga1pcjrthhijj6m2v6u65v70.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.crosshyper.AIFace",
+            "certificate_hash": "697b412d5d3a28428fa4b08747f087a77ae7c542"
+          }
+        },
+        {
+          "client_id": "979720913980-42dracvfoioph485acmgd14d8r4t3s1s.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.crosshyper.AIFace",
+            "certificate_hash": "399b016e8c4cb8467996b972c9e4cf206d1b2687"
+          }
+        },
+        {
+          "client_id": "979720913980-e3p3uk3h336t8fr1ki45tbla3mqj9ogd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.crosshyper.AIFace",
+            "certificate_hash": "724db7d10602263758db15db66e7c44780f77f4b"
+          }
+        },
+        {
+          "client_id": "979720913980-g8ilnlmtdq8d3079rscdmkig9hcbf50h.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.crosshyper.AIFace",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "979720913980-rue38t5h9fkmb22ciu5p472a0s2gc6co.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWAOuHdJBLiuPhkzyNeLOubz67--VTkoM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "979720913980-rue38t5h9fkmb22ciu5p472a0s2gc6co.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:979720913980:android:96fce919ff577484792f39",
+        "android_client_info": {
+          "package_name": "com.crosshyper.firstlook"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "979720913980-1lu96341e151hfvrvdus922s2dn5uc26.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.crosshyper.firstlook",
+            "certificate_hash": "697b412d5d3a28428fa4b08747f087a77ae7c542"
+          }
+        },
+        {
+          "client_id": "979720913980-rue38t5h9fkmb22ciu5p472a0s2gc6co.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWAOuHdJBLiuPhkzyNeLOubz67--VTkoM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "979720913980-rue38t5h9fkmb22ciu5p472a0s2gc6co.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
