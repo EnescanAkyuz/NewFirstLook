@@ -24,7 +24,7 @@ class GeminiClient(
             "GEMINI_API_KEY boş. local.properties içine GEMINI_API_KEY=... ekleyip tekrar derleyin."
         }
 
-        val model = "gemini-2.5-flash"
+        val model = "gemini-3.1-flash-lite-preview"
         val url = "https://generativelanguage.googleapis.com/v1beta/models/$model:generateContent?key=$apiKey"
 
         val bodyObj = GeminiGenerateContentRequest(
